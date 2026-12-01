@@ -1466,46 +1466,6 @@
       "icon": "https://cdn-zcode.z.ai/zcode/official-plugin/assets/context7/icon.png"
     },
     {
-      "name": "convex",
-      "displayName": "Convex",
-      "description": "Official Convex plugin for Claude Code with bundled Convex skills, the convex-expert subagent for code-writing, a runtime-error monitor, and MCP access for backend development, schema design, real-time features, auth, file storage, scheduled jobs, and AI agents.",
-      "author": {
-        "name": "Convex",
-        "url": "https://convex.dev"
-      },
-      "category": "database",
-      "source": {
-        "source": "url",
-        "url": "https://github.com/get-convex/convex-backend-skill.git",
-        "sha": "6ca54f6e2e7582812187b8a5a4783fb4dff52692"
-      },
-      "homepage": "https://github.com/get-convex/convex-backend-skill",
-      "keywords": [
-        "convex",
-        "backend",
-        "database",
-        "realtime",
-        "reactive",
-        "websocket",
-        "auth",
-        "storage",
-        "scheduler",
-        "cron",
-        "agent",
-        "rag",
-        "mobile",
-        "typescript",
-        "mcp"
-      ],
-      "description_i18n": {
-        "zh-CN": "Convex 官方插件：技能库、convex-expert 子代理、运行时错误监控、MCP 后端开发"
-      },
-      "displayName_i18n": {
-        "zh-CN": "Convex"
-      },
-      "icon": "https://cdn-zcode.z.ai/zcode/official-plugin/assets/convex/icon.png"
-    },
-    {
       "name": "crowdsec",
       "description": "Operational skill for installing, configuring, operating, and debugging CrowdSec (cscli, LAPI/CAPI, hub, bouncers, WAF/AppSec) across bare-metal, Docker, and Kubernetes.",
       "author": {
